@@ -1,0 +1,439 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'e1dfda465fe3fed8d3cd606020f4bb50',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/e1dfda465fe3fed8d3cd606020f4bb50/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ आपको दीपावली की हार्दिक शुभकामनाएँ! ✨</title>
+    <style>
+        /* सामान्य बॉडी स्टाइल */
+        body {
+            font-family: 'Nirmala UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ffecd2, #fcb69f); /* हल्का नारंगी और पीला */
+            color: #333;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        /* मुख्य कंटेनर (कार्ड) स्टाइल - अब इसमें आतिशबाजी होगी */
+        .container {
+            background: radial-gradient(circle at center, rgba(255, 250, 240, 0.98) 0%, rgba(255, 239, 213, 0.95) 100%); /* धार्मिक ग्रेडिएंट बैकग्राउंड */
+            padding: 40px 50px;
+            border-radius: 25px;
+            border: 3px solid #DAA520; /* सुनहरी बॉर्डर */
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 215, 0, 0.5); /* गहरा और सुनहरी चमक वाला शैडो */
+            max-width: 650px;
+            width: 90%;
+            margin: 30px auto;
+            position: relative; /* आतिशबाजी को इसके अंदर रखने के लिए */
+            z-index: 1; /* मुख्य सामग्री को सबसे ऊपर रखें */
+            overflow: hidden; /* आतिशबाजी को कंटेनर के बाहर जाने से रोके */
+            isolation: isolate; /* z-index ठीक से काम करने के लिए */
+        }
+        
+        /* कंटेनर के अंदर आतिशबाजी */
+        .fireworks-in-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0; /* कंटेनर के अंदर मुख्य सामग्री के पीछे रखें */
+            opacity: 0.7; /* थोड़ा पारदर्शी */
+        }
+        .firework {
+            position: absolute;
+            width: 18px; /* आतिशबाजी का साइज़ */
+            height: 18px;
+            background: radial-gradient(white, gold, orange, red, transparent 80%);
+            border-radius: 50%;
+            opacity: 0;
+            box-shadow: 0 0 25px 12px rgba(255, 215, 0, 0.8);
+            animation: firework-burst 2.2s forwards cubic-bezier(0.1, 1, 0.5, 1);
+        }
+        @keyframes firework-burst {
+            0% { transform: scale(0.1); opacity: 1; }
+            100% { transform: scale(2.0); opacity: 0; }
+        }
+
+        /* कंटेनर के लिए सजावटी पैटर्न (कोनों पर) */
+        .container:before, .container:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            border: 5px solid #DAA520;
+            border-radius: 10px;
+            opacity: 0.7;
+            z-index: -1;
+        }
+        .container:before {
+            top: -20px;
+            left: -20px;
+            border-right: none;
+            border-bottom: none;
+            transform: rotate(45deg);
+        }
+        .container:after {
+            bottom: -20px;
+            right: -20px;
+            border-left: none;
+            border-top: none;
+            transform: rotate(45deg);
+        }
+
+        /* हेडिंग और पैराग्राफ स्टाइल */
+        h1 {
+            color: #8B4513; /* SaddleBrown */
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3), 0 0 10px rgba(255, 215, 0, 0.7);
+            line-height: 1.2;
+            font-weight: bolder;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: #B8860B; /* DarkGoldenRod */
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+        .gif-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2), 0 0 15px rgba(255, 215, 0, 0.4);
+        }
+
+        /* इनपुट और बटन समूह */
+        .input-group {
+            margin-top: 25px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .input-label {
+            font-size: 1.1em;
+            color: #8B4513; /* SaddleBrown */
+            font-weight: bold;
+            margin-bottom: 5px;
+            /* सजावटी स्टाइल */
+            background: linear-gradient(45deg, #FFD700, #FFA500); /* सुनहरा-नारंगी ग्रेडिएंट */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1px dashed #DAA520;
+        }
+        input[type="text"] {
+            width: calc(100% - 22px);
+            max-width: 400px;
+            padding: 14px;
+            border: 2px solid #DAA520;
+            border-radius: 10px;
+            font-size: 1.2em;
+            outline: none;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            font-family: 'Nirmala UI', cursive, sans-serif; /* थोड़ा सजावटी फ़ॉन्ट */
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        input[type="text"]:focus {
+            border-color: #CD853F;
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), 0 0 8px rgba(218, 165, 32, 0.5);
+        }
+
+        /* सामान्य एक्शन बटन स्टाइल */
+        .action-button {
+            background-color: #D2691E; /* Chocolate */
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            font-weight: bolder;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-decoration: none;
+            width: fit-content;
+            margin: 0 auto;
+        }
+        .action-button:hover {
+            background-color: #A0522D; /* Sienna */
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        /* शेयर लिंक कंटेनर (अब यह इस्तेमाल नहीं होगा क्योंकि सीधा शेयर है) */
+        #shareLinkContainer {
+            display: none; /* इसे हमेशा छिपा कर रखें */
+        }
+        
+        .from-sender {
+            font-style: italic;
+            font-size: 1.3em;
+            color: #8B4513;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        /* टेक्स्ट एनिमेशन */
+        .animated-text span {
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fade-in-up 0.8s forwards,
+                       blinking-color 2s infinite alternate;
+            margin-right: 0.2em;
+        }
+
+        @keyframes fade-in-up {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes blinking-color {
+            0% { color: #8B4513; transform: scale(1); }
+            25% { color: #DAA520; transform: scale(1.05); }
+            50% { color: #CD853F; transform: scale(1); }
+            75% { color: #D2691E; transform: scale(1.05); }
+            100% { color: #8B4513; transform: scale(1); }
+        }
+
+        /* WhatsApp शेयर बटन के लिए विशिष्ट स्टाइल */
+        #whatsappShareButton {
+            background-color: #25D366; /* WhatsApp Green */
+            border-radius: 50px; /* पूरी तरह से गोल बनाने के लिए */
+            padding: 12px 25px;
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-decoration: none;
+            color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-top: 15px;
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: bold; /* WhatsApp बटन पर टेक्स्ट को बोल्ड करें */
+        }
+        #whatsappShareButton:hover {
+            background-color: #1DA851; /* Darker Green on hover */
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        .whatsapp-icon {
+            width: 20px;
+            height: 20px;
+            vertical-align: middle;
+            filter: drop-shadow(0 0 1px rgba(0,0,0,0.3)); /* लोगो पर हल्का शैडो */
+        }
+
+        /* छोटे स्क्रीन के लिए रिस्पॉन्सिव स्टाइल */
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 30px;
+                margin: 20px auto;
+            }
+            h1 {
+                font-size: 2.2em;
+            }
+            p {
+                font-size: 1em;
+            }
+            .input-group {
+                gap: 15px;
+            }
+            input[type="text"] {
+                width: 100%;
+                max-width: unset;
+            }
+            .action-button, #whatsappShareButton {
+                width: 100%;
+                margin-left: 0;
+                margin-right: 0;
+            }
+            .container:before, .container:after {
+                width: 40px;
+                height: 40px;
+                border-width: 3px;
+            }
+            .container:before { top: -15px; left: -15px; }
+            .container:after { bottom: -15px; right: -15px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- कंटेनर के अंदर आतिशबाजी के लिए div -->
+        <div class="fireworks-in-container" id="fireworks-container"></div>
+
+        <h1 id="animatedHeading"></h1>
+        <div class="gif-container">
+            <img src="laxmi.gif" alt="देवी लक्ष्मी जी की एनिमेटेड छवि">
+        </div>
+        <p id="animatedPara1"></p>
+        <p id="animatedPara2"></p>
+
+        <div class="input-group">
+            <label for="senderName" class="input-label">आपका शुभ नाम</label>
+            <input type="text" id="senderName" placeholder="✨ आपका नाम यहाँ लिखें ✨">
+            
+            <a id="whatsappShareDirect" href="#" target="_blank" style="text-decoration: none;">
+                <button id="whatsappShareButton">
+                    <!-- WhatsApp SVG Logo - यह अब सही होना चाहिए -->
+                    <svg class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                        <path fill="white" d="M380.9 97.1C339.6 55.8 281.3 35 224 35c-54.7 0-107 17.7-147 50.1-39.7 32.7-72.9 76.5-93.5 125.6L0 480l130.6-32.4c21.8 11.8 45.4 17.9 69.3 17.9h.1c70.6 0 129.5-22.7 176-65.7C432 371.4 453.7 313.1 453.7 256c0-54.7-17.7-107-50.1-147-32.7-39.7-76.5-72.9-125.6-93.5zM224 416c-24.9 0-49-6.9-70.3-20.2l-3.3-1.9-32.9 8.2 8.7-32.1-2.1-3.4c-12.7-20.7-20.2-44.2-20.2-69.1 0-54.7 21.6-98.3 64.9-130.5 43.5-32.4 98.7-50.1 155.8-50.1 55.4 0 100.9 21.6 133.4 54.1 32.5 32.5 54.1 77 54.1 133.4 0 54.7-21.6 98.3-64.9 130.5-43.5 32.4-98.7 50.1-155.8 50.1zm80.2-111.9c-2.4-1.2-14.3-7.1-16.5-7.9-2.2-.9-3.8-.4-5.4 1.5-1.6 1.8-6.1 7.1-7.4 8.5-1.4 1.4-2.8 1.6-5.2 .8-1.5-.5-6.3-2.3-11.9-7.3-3.6-3.2-8.5-7.9-12-12.8-3.4-5.1-6.8-11.4-8.7-14.8-1.8-3.4-.2-5.3 1.5-6.9 1.4-1.4 3.2-3.8 4.7-5.7 1.6-1.9 2.1-3.3 3.1-5.3 1-.9 2-1.9 1.5-2.8-.5-.9-2.2-5.4-3.1-7.4-.9-2-.9-4.7-1.4-6.2-.5-1.5-4.1-9.7-11.3-13.6-7.2-3.9-12.5-3-15.3-3.4-2.8-.4-5.9-.4-9.1-.4-3.1 0-8.2 1.2-12.5 6.1-4.3 4.9-16.4 15.8-16.4 38.6 0 22.8 16.8 44.8 19.1 47.6 2.4 2.8 32.9 50.3 79.9 65.5 42.6 13.9 46.5 11.2 54.8 10.6 8.3-.6 24.3-9.9 27.8-19.3 3.5-9.4 3.5-17.5 2.4-19.3-1.1-1.8-2.2-2.7-4.6-3.9z"/>
+                    </svg>
+                    WhatsApp पर शेयर करें
+                </button>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const headingText = "✨ शुभ दीपावली! ✨";
+        const para1Text = "यह पर्व आपके जीवन में सुख, समृद्धि और शांति लाए। घर में खुशहाली और उत्तम स्वास्थ्य प्रदान करे।";
+        const para2Text = "आपको और आपके परिवार को हार्दिक शुभकामनाएँ!";
+
+        function animateText(elementId, text) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = '';
+            const words = text.split(' ').filter(word => word.length > 0);
+
+            words.forEach((word, index) => {
+                const span = document.createElement('span');
+                span.textContent = word + (index < words.length - 1 ? ' ' : '');
+                span.style.animationDelay = `${index * 0.08}s`;
+                element.appendChild(span);
+            });
+            element.classList.add('animated-text');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            animateText('animatedHeading', headingText);
+            animateText('animatedPara1', para1Text);
+            animateText('animatedPara2', para2Text);
+
+            const params = new URLSearchParams(window.location.search);
+            const sender = params.get('from');
+            if (sender) {
+                const personalizedPara2 = document.getElementById('animatedPara2');
+                personalizedPara2.innerHTML = `<span class="from-sender">${decodeURIComponent(sender)} की ओर से</span> आपको और आपके परिवार को हार्दिक शुभकामनाएँ!`;
+                personalizedPara2.classList.remove('animated-text');
+                document.getElementById('senderName').value = decodeURIComponent(sender);
+            }
+            
+            // शुरुआत में अधिक आतिशबाजी (कंटेनर के अंदर)
+            for (let i = 0; i < 20; i++) { // संख्या को 20 पर सेट किया ताकि बहुत ज़्यादा न हो, पर प्रभावी दिखे
+                createFirework();
+            }
+
+            // WhatsApp शेयर बटन पर क्लिक इवेंट जोड़ें
+            document.getElementById('whatsappShareDirect').addEventListener('click', (event) => {
+                // शेयर बटन पर क्लिक करने पर ही लिंक जनरेट और खोलें
+                const senderName = document.getElementById('senderName').value.trim();
+                if (!senderName) {
+                    alert('कृपया अपना नाम दर्ज करें!');
+                    event.preventDefault(); // अगर नाम नहीं है तो WhatsApp न खोलें
+                    return;
+                }
+                updateWhatsAppLink(); // सुनिश्चित करें कि href अपडेटेड है
+                // event.preventDefault() यहाँ ज़रूरी नहीं है क्योंकि a टैग का default behaviour हमें चाहिए
+                // createFirework() ऑटोमेटिकली setInterval से चल रहा है
+            });
+
+            // इनपुट बॉक्स में टेक्स्ट बदलते ही WhatsApp लिंक अपडेट करें
+            document.getElementById('senderName').addEventListener('input', () => {
+                updateWhatsAppLink();
+            });
+
+            // पेज लोड होने पर भी WhatsApp लिंक अपडेट करें
+            updateWhatsAppLink();
+        });
+
+        // WhatsApp शेयर लिंक अपडेट करने का फंक्शन
+        function updateWhatsAppLink() {
+            const senderName = document.getElementById('senderName').value.trim();
+            const currentUrl = window.location.origin + window.location.pathname;
+            let shareUrl = currentUrl;
+
+            if (senderName) {
+                shareUrl += `?from=${encodeURIComponent(senderName)}`;
+            }
+
+            // WhatsApp मैसेज संक्षिप्त किया गया
+            const whatsappMessage = `${senderName ? `${senderName} ने` : 'किसी ने'} आपको दीपावली की शुभकामनाएँ भेजी हैं! शुभकामनाएँ देखने के लिए लिंक पर क्लिक करें: ${shareUrl}`;
+            document.getElementById('whatsappShareDirect').href = `https://api.whatsapp.com/send?text=${encodeURIComponent(whatsappMessage)}`;
+        }
+
+        // आतिशबाजी बनाने का फंक्शन
+        function createFirework() {
+            const container = document.getElementById('fireworks-container'); // अब यह .fireworks-in-container है
+            if (!container) return;
+
+            const firework = document.createElement('div');
+            firework.className = 'firework';
+            
+            // कंटेनर के अंदर रैंडम स्थिति
+            firework.style.left = `${Math.random() * 100}%`;
+            firework.style.top = `${Math.random() * 100}%`;
+            
+            firework.style.animationDelay = `${Math.random() * 0.6}s`; // देरी
+            firework.style.animationDuration = `${1.8 + Math.random() * 0.8}s`; // अवधि
+
+            container.appendChild(firework);
+
+            firework.addEventListener('animationend', () => {
+                firework.remove();
+            });
+        }
+
+        // लगातार आतिशबाजी बनाएँ (कंटेनर के अंदर)
+        setInterval(createFirework, 500); // अंतराल को 500ms पर सेट किया
+    </script>
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'e1dfda465fe3fed8d3cd606020f4bb50',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/e1dfda465fe3fed8d3cd606020f4bb50/invoke.js"></script>
